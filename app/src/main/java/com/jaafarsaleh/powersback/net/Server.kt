@@ -30,7 +30,7 @@ data class RemoteConfig(
  * Remote config + anonymous outage upload.
  *
  * Server contact is expected to fail most of the time (no internet, app blocked,
- * laptop switched off). Every failure is swallowed silently; the last good config is
+ * server down). Every failure is swallowed silently; the last good config is
  * kept and queued records simply wait for the next attempt.
  *
  * Expected config file:

@@ -87,6 +87,6 @@ One phone on a grid socket acts as the sensor. When power is confirmed, it sends
 ## Server and remote config
 
 - Open source on GitHub, published under Jaafar's own name.
-- The remote config file and the log endpoint run on Jaafar's home laptop. The home IP is dynamic, so DNS is kept current with favonia's cloudflare-ddns Docker container.
+- The remote config file and the log endpoint run on a Cloudflare Worker (see `server/`).
 - **The app must expect server contact to fail most of the time:** no internet, internet blocked for the app by the user, or the server switched off. It works fully offline, keeps the last config it received, and retries quietly without bothering the user.
 - A field in the config file can point to a new config location for future updates.
