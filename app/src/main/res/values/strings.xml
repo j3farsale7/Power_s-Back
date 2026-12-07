@@ -1,0 +1,194 @@
+<resources>
+    <string name="app_name">Power\'s Back!</string>
+    <!-- Names drawn by Android itself, which ignores the in-app language. The RLM keeps "!" on the left of the Arabic. -->
+    <string name="app_label_ar" translatable="false">إجت الكهربا!&#x200F;</string>
+    <string name="app_label_en" translatable="false">Power\'s Back!</string>
+
+    <!-- Status (flowchart steps) -->
+    <string name="status_off">Off</string>
+    <string name="status_off_hint">Plug the phone into a wall socket and press the button.</string>
+    <string name="status_activated">Activated</string>
+    <string name="status_waiting">Waiting for an outage</string>
+    <string name="status_armed">Armed, I\'ll ring when the power comes back</string>
+    <string name="status_confirming">Power detected, confirming…</string>
+    <string name="status_countdown">Power\'s back! Ringing soon</string>
+    <string name="status_ringing">Power\'s back!</string>
+    <string name="status_snoozed">Snoozed</string>
+    <string name="outage_running">Outage since %1$s (%2$s)</string>
+
+    <!-- Main screen -->
+    <string name="main_switch">Main switch</string>
+    <string name="switch_state_on">On</string>
+    <string name="switch_state_off">Off</string>
+    <string name="infinity" translatable="false">∞</string>
+    <string name="light_delay">Delay</string>
+    <string name="light_delay_desc">Confirmation delay: %1$s</string>
+    <string name="light_cycles">Cycles</string>
+    <string name="light_cycles_desc">Cycles left: %1$s</string>
+    <string name="light_broadcast">Home Wi-Fi</string>
+    <string name="light_broadcast_on">Home sharing on</string>
+    <string name="light_broadcast_off">Home sharing off</string>
+    <string name="light_snooze">Snooze</string>
+    <string name="light_snooze_on">Snooze: %1$s</string>
+    <string name="light_snooze_off">Snooze off</string>
+    <string name="light_sharing">Stats</string>
+    <string name="light_sharing_on">Anonymous outage sharing on</string>
+    <string name="light_sharing_off">Anonymous outage sharing off</string>
+    <string name="toast_could_not_start">Android didn\'t let the app start. Open it and try again.</string>
+
+    <!-- Activation tips -->
+    <string name="socket_tip_title">Use a real wall socket</string>
+    <string name="socket_tip_text">Plug the charger into a regular grid socket, not one powered by a battery, UPS or solar inverter. Otherwise I can\'t tell when the grid comes back.</string>
+    <string name="low_battery_title">Low battery</string>
+    <string name="low_battery_text">Your battery is at %1$d%%. The phone might die before the power comes back.</string>
+    <string name="dont_show_again">Don\'t show this tip again</string>
+    <string name="got_it">Got it</string>
+
+    <!-- Actions -->
+    <string name="action_skip">Skip</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_snooze">Snooze</string>
+    <string name="action_snooze_min">Snooze %1$d min</string>
+    <string name="action_turn_off">Turn off</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="off">Off</string>
+
+    <!-- Notifications -->
+    <string name="channel_status">Monitoring status</string>
+    <string name="channel_status_desc">Permanent notification while the switch is on</string>
+    <string name="channel_alarm">Power\'s back alarm</string>
+    <string name="channel_alarm_desc">Full-screen alarm when the power returns</string>
+    <string name="channel_countdown">Ringing soon</string>
+    <string name="channel_countdown_desc">Chance to skip the alarm while you\'re using the phone</string>
+    <string name="channel_info">General</string>
+    <string name="notif_cycles_left">Cycles left: %1$s</string>
+    <string name="notif_snoozed_until">until %1$s</string>
+    <string name="notif_countdown_title">Power\'s back!</string>
+    <plurals name="notif_countdown_text">
+        <item quantity="one">Power\'s back! Ringing in %1$d second. Tap Skip to silence.</item>
+        <item quantity="other">Power\'s back! Ringing in %1$d seconds. Tap Skip to silence.</item>
+    </plurals>
+    <string name="notif_cycles_done_title">All cycles done</string>
+    <string name="notif_cycles_done_text">The switch turned itself off. Press it again for the next night.</string>
+    <string name="alarm_title">Power\'s back!</string>
+    <string name="alarm_subtitle">Grid electricity is on. Go charge everything.</string>
+    <string name="ringing_title">Power\'s back!</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="section_language">Language</string>
+    <string name="setting_app_language">App language · اللغة</string>
+    <string name="section_detection">Detection</string>
+    <string name="setting_delay">Confirmation delay</string>
+    <string name="setting_delay_help">Charging must last this long before I ring, so short flickers don\'t wake you.</string>
+    <string name="delay_instant">Instant</string>
+    <string name="setting_cycles">Number of cycles</string>
+    <string name="cycles_infinite">∞ Infinite</string>
+    <string name="setting_skip">Skip countdown when the phone is in use (unlocked)</string>
+    <string name="skip_off">Ring immediately</string>
+    <string name="section_sharing">Sharing</string>
+    <string name="setting_broadcast">Home sharing over Wi-Fi</string>
+    <string name="setting_broadcast_help">Turn this on in every phone at home. The phone on a grid socket tells the others when power is back. Uses a bit more battery while listening.</string>
+    <string name="setting_share_data">Share anonymous outage data</string>
+    <string name="setting_share_data_help">Only outage start, duration and city. No name, device ID or location.</string>
+    <string name="setting_city">City</string>
+    <string name="city_prefer_not">Prefer not to say</string>
+    <string name="section_alarm">Alarm</string>
+    <string name="sound_voice">Voice messages</string>
+    <string name="sound_voice_help">Built-in funny voice clips, picked at random</string>
+    <string name="sound_video_ring">Video ring</string>
+    <string name="sound_video_ring_help">The ring from the Power\'s Back videos</string>
+    <string name="sound_ringtone">Phone ringtone</string>
+    <string name="sound_ringtone_help">Pick one of your phone\'s sounds</string>
+    <string name="sound_custom">Sound or music file</string>
+    <string name="sound_custom_help">Pick any audio file</string>
+    <string name="setting_voice_language">Voice language</string>
+    <string name="lang_english" translatable="false">English</string>
+    <string name="lang_arabic" translatable="false">العربية</string>
+    <string name="setting_snooze">Snooze</string>
+    <string name="setting_max_ring">Maximum ring time</string>
+    <string name="setting_vibrate">Vibrate</string>
+    <string name="preview_sound">Preview alarm</string>
+    <string name="preview_stop">Stop preview</string>
+    <string name="section_about">Phone setup</string>
+    <string name="setting_setup_guide">Setup guide</string>
+    <string name="setting_setup_guide_help">Permissions, battery and background settings</string>
+    <string name="setting_background">Background activity</string>
+    <string name="setting_notifications">Notification settings</string>
+
+    <!-- Units -->
+    <plurals name="seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="outages">
+        <item quantity="one">%d outage</item>
+        <item quantity="other">%d outages</item>
+    </plurals>
+    <string name="short_minutes">%dm</string>
+    <string name="short_seconds">%ds</string>
+    <string name="duration_hm">%1$dh %2$dm</string>
+    <string name="duration_m">%1$dm</string>
+    <string name="duration_s">%1$ds</string>
+
+    <!-- Outage log -->
+    <string name="log_title">Outage log</string>
+    <string name="log_clear">Clear</string>
+    <string name="log_clear_title">Clear the outage log?</string>
+    <string name="log_clear_text">This deletes every recorded outage on this phone. The ministry would approve.</string>
+    <string name="log_empty">No outages recorded yet. Enjoy it while it lasts.</string>
+    <string name="log_ongoing">Outage in progress</string>
+    <string name="log_ongoing_since">Since %1$s, %2$s so far</string>
+    <string name="log_monthly">Monthly totals</string>
+    <string name="log_month_summary">%1$s in the dark · %2$s</string>
+    <string name="log_month_average">Average outage: %1$s</string>
+    <string name="log_satire">Official schedule: 4 hours off, 2 on. Official forecast: better next month.</string>
+    <string name="log_all">All outages</string>
+
+    <!-- Setup guide -->
+    <string name="setup_title">Setup</string>
+    <string name="setup_intro">A few one-time steps so Android doesn\'t put the app to sleep while you do.</string>
+    <string name="setup_allow">Allow</string>
+    <string name="setup_open_settings">Open settings</string>
+    <string name="setup_done_mark">✓ Done</string>
+    <string name="setup_notif_title">Notifications</string>
+    <string name="setup_notif_body">Needed for the status notification and the alarm itself.</string>
+    <string name="setup_battery_title">Battery optimization</string>
+    <string name="setup_battery_body">Let the app run without restrictions so Android doesn\'t freeze it at night.</string>
+    <string name="setup_fullscreen_title">Full-screen alarm</string>
+    <string name="setup_fullscreen_body">Lets the alarm wake the screen and show over the lock screen.</string>
+    <string name="setup_bg_title">Background activity</string>
+    <string name="setup_bg_xiaomi">On Xiaomi, Redmi and POCO: turn on Autostart for \"Power\'s Back!\", and set Battery saver to \"No restrictions\".</string>
+    <string name="setup_bg_samsung">On Samsung: Settings › Battery › Background usage limits › add \"Power\'s Back!\" to \"Never sleeping apps\".</string>
+    <string name="setup_bg_huawei">On Huawei and Honor: App launch › \"Power\'s Back!\" › Manage manually, and allow all three options.</string>
+    <string name="setup_bg_oppo">On OPPO, realme and OnePlus: allow Auto launch and set battery usage to \"Allow background activity\".</string>
+    <string name="setup_bg_vivo">On vivo: allow background start-up and high background power use for \"Power\'s Back!\".</string>
+    <string name="setup_bg_generic">Make sure background activity is allowed for \"Power\'s Back!\" in the app\'s battery settings.</string>
+    <string name="setup_data_title">Help count the darkness</string>
+    <string name="setup_data_body">Share anonymous outage records for public stats: only start time, duration and city. No name, no device ID, no location permission. You can change this later.</string>
+    <string name="setup_done">Done</string>
+
+    <!-- Cities -->
+    <string name="city_damascus">Damascus</string>
+    <string name="city_rif_dimashq">Rif Dimashq</string>
+    <string name="city_aleppo">Aleppo</string>
+    <string name="city_homs">Homs</string>
+    <string name="city_hama">Hama</string>
+    <string name="city_latakia">Latakia</string>
+    <string name="city_tartus">Tartus</string>
+    <string name="city_idlib">Idlib</string>
+    <string name="city_daraa">Daraa</string>
+    <string name="city_suwayda">As-Suwayda</string>
+    <string name="city_quneitra">Quneitra</string>
+    <string name="city_deir_ez_zor">Deir ez-Zor</string>
+    <string name="city_raqqa">Raqqa</string>
+    <string name="city_hasakah">Al-Hasakah</string>
+    <string name="city_qamishli">Qamishli</string>
+
+    <!-- Quick Settings tile / service -->
+</resources>

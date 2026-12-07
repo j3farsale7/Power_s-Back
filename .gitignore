@@ -8,8 +8,21 @@
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
 .DS_Store
-/build
+build/
 /captures
+.kotlin/
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml
+
+# Build outputs and release files
+*.apk
+*.aab
+release/
+
+# Service configs and environment files
+google-services.json
+.env
+.env.*
 .externalNativeBuild
 .cxx
 local.properties
@@ -18,3 +31,10 @@ local.properties
 keystore.properties
 *.jks
 *.keystore
+
+# Kept on disk but not published (unclear rights to share publicly)
+/app/buttonexamples/
+/app/src/main/assets/voices/ar/power_back/wakeup_mokhless.m4a
+/app/src/main/assets/voices/ar/power_back/ringtone1.mp3
+/app/src/main/assets/voices/ar/power_back/zaghrouta_celebration.mp3
+/app/src/main/assets/voices/ar/power_back/alarm_clock_sound_effect.mp3

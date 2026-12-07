@@ -1,0 +1,23 @@
+name = "powersback-server"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Serve the Worker on your subdomain. Cloudflare creates the DNS record itself.
+routes = [
+  { pattern = "powersback.jaafarsaleh.dev", custom_domain = true }
+]
+
+# The database for outage records (create it with: npx wrangler@latest d1 create powersback)
+[[d1_databases]]
+binding = "DB"
+database_name = "powersback"
+database_id = "55f7127e-29b0-4401-8ae8-eb5cd448a387"
+migrations_dir = "migrations"
+
+# The remote config (create it with: npx wrangler@latest kv namespace create CONFIG)
+[[kv_namespaces]]
+binding = "CONFIG"
+id = "15fde0f5858149e69057a90078bd0be5"
+
+[observability]
+enabled = true

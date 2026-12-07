@@ -1,0 +1,6 @@
+{
+  "log_endpoint": "https://powersback.jaafarsaleh.dev/v1/outages",
+  "features": {
+    "switch_on_jokes": false
+  }
+}

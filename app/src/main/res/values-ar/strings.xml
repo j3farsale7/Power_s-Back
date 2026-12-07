@@ -1,0 +1,202 @@
+<resources>
+    <string name="app_name">إجت الكهربا!&#x200F;</string>
+
+    <!-- Status (flowchart steps) -->
+    <string name="status_off">متوقف</string>
+    <string name="status_off_hint">صِل الهاتف بمقبس الحائط ثم اضغط الزر.</string>
+    <string name="status_activated">تم التفعيل</string>
+    <string name="status_waiting">بانتظار انقطاع الكهرباء</string>
+    <string name="status_armed">جاهز، سأرنّ عندما ترجع الكهرباء</string>
+    <string name="status_confirming">تم رصد الكهرباء، جارٍ التأكد…</string>
+    <string name="status_countdown">رجعت الكهرباء! سيرنّ المنبّه قريبًا</string>
+    <string name="status_ringing">رجعت الكهرباء!</string>
+    <string name="status_snoozed">غفوة</string>
+    <string name="outage_running">الانقطاع منذ %1$s (%2$s)</string>
+
+    <!-- Main screen -->
+    <string name="main_switch">المفتاح الرئيسي</string>
+    <string name="switch_state_on">يعمل</string>
+    <string name="switch_state_off">متوقف</string>
+    <string name="light_delay">التأخير</string>
+    <string name="light_delay_desc">مدة التأكد: %1$s</string>
+    <string name="light_cycles">الدورات</string>
+    <string name="light_cycles_desc">الدورات المتبقية: %1$s</string>
+    <string name="light_broadcast">واي فاي المنزل</string>
+    <string name="light_broadcast_on">المشاركة المنزلية مفعّلة</string>
+    <string name="light_broadcast_off">المشاركة المنزلية متوقفة</string>
+    <string name="light_snooze">غفوة</string>
+    <string name="light_snooze_on">الغفوة: %1$s</string>
+    <string name="light_snooze_off">الغفوة متوقفة</string>
+    <string name="light_sharing">إحصاءات</string>
+    <string name="light_sharing_on">مشاركة الانقطاعات دون هوية مفعّلة</string>
+    <string name="light_sharing_off">مشاركة الانقطاعات دون هوية متوقفة</string>
+    <string name="toast_could_not_start">لم يسمح أندرويد بتشغيل التطبيق. افتحه وحاول مجددًا.</string>
+
+    <!-- Activation tips -->
+    <string name="socket_tip_title">استخدم مقبس حائط حقيقيًا</string>
+    <string name="socket_tip_text">صِل الشاحن بمقبس على كهرباء الدولة، لا بمقبس يعمل على بطارية أو UPS أو إنفرتر شمسي. وإلا فلن أعرف متى ترجع الكهرباء.</string>
+    <string name="low_battery_title">البطارية منخفضة</string>
+    <string name="low_battery_text">بطاريتك عند %1$d٪. قد ينطفئ الهاتف قبل أن ترجع الكهرباء.</string>
+    <string name="dont_show_again">لا تعرض هذه النصيحة مجددًا</string>
+    <string name="got_it">فهمت</string>
+
+    <!-- Actions -->
+    <string name="action_skip">تخطّي</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="action_snooze">غفوة</string>
+    <string name="action_snooze_min">غفوة %1$d د</string>
+    <string name="action_turn_off">إطفاء</string>
+    <string name="back">رجوع</string>
+    <string name="cancel">إلغاء</string>
+    <string name="off">متوقف</string>
+
+    <!-- Notifications -->
+    <string name="channel_status">حالة المراقبة</string>
+    <string name="channel_status_desc">إشعار دائم ما دام المفتاح يعمل</string>
+    <string name="channel_alarm">منبّه رجوع الكهرباء</string>
+    <string name="channel_alarm_desc">منبّه بملء الشاشة عند رجوع الكهرباء</string>
+    <string name="channel_countdown">سيرنّ قريبًا</string>
+    <string name="channel_countdown_desc">فرصة لتخطي المنبّه أثناء استخدام الهاتف</string>
+    <string name="channel_info">عام</string>
+    <string name="notif_cycles_left">الدورات المتبقية: %1$s</string>
+    <string name="notif_snoozed_until">حتى %1$s</string>
+    <string name="notif_countdown_title">رجعت الكهرباء!</string>
+    <plurals name="notif_countdown_text">
+        <item quantity="zero">رجعت الكهرباء! سيرنّ المنبّه خلال %1$d ثانية. اضغط «تخطّي» لإسكاته.</item>
+        <item quantity="one">رجعت الكهرباء! سيرنّ المنبّه خلال ثانية واحدة. اضغط «تخطّي» لإسكاته.</item>
+        <item quantity="two">رجعت الكهرباء! سيرنّ المنبّه خلال ثانيتين. اضغط «تخطّي» لإسكاته.</item>
+        <item quantity="few">رجعت الكهرباء! سيرنّ المنبّه خلال %1$d ثوانٍ. اضغط «تخطّي» لإسكاته.</item>
+        <item quantity="many">رجعت الكهرباء! سيرنّ المنبّه خلال %1$d ثانية. اضغط «تخطّي» لإسكاته.</item>
+        <item quantity="other">رجعت الكهرباء! سيرنّ المنبّه خلال %1$d ثانية. اضغط «تخطّي» لإسكاته.</item>
+    </plurals>
+    <string name="notif_cycles_done_title">انتهت كل الدورات</string>
+    <string name="notif_cycles_done_text">أطفأ المفتاح نفسه. اضغطه مجددًا لليلة القادمة.</string>
+    <string name="alarm_title">رجعت الكهرباء!</string>
+    <string name="alarm_subtitle">كهرباء الدولة موجودة. اشحن كل شيء بسرعة.</string>
+    <string name="ringing_title">إجت الكهربا!</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="section_language">اللغة</string>
+    <string name="setting_app_language">لغة التطبيق · Language</string>
+    <string name="section_detection">الرصد</string>
+    <string name="setting_delay">مدة التأكد</string>
+    <string name="setting_delay_help">يجب أن يستمر الشحن هذه المدة قبل أن أرنّ، حتى لا توقظك الومضات القصيرة.</string>
+    <string name="delay_instant">فوري</string>
+    <string name="setting_cycles">عدد الدورات</string>
+    <string name="cycles_infinite">∞ بلا حدود</string>
+    <string name="setting_skip">مهلة التخطي عندما يكون الهاتف قيد الاستخدام (غير مقفل)</string>
+    <string name="skip_off">رنين فوري</string>
+    <string name="section_sharing">المشاركة</string>
+    <string name="setting_broadcast">المشاركة المنزلية عبر الواي فاي</string>
+    <string name="setting_broadcast_help">فعّلها في كل هاتف في المنزل. يخبر الهاتف الموصول بمقبس الكهرباء بقية الهواتف عند رجوعها. تستهلك بطارية أكثر قليلًا أثناء الاستماع.</string>
+    <string name="setting_share_data">مشاركة بيانات الانقطاع دون هوية</string>
+    <string name="setting_share_data_help">فقط بداية الانقطاع ومدته والمدينة. بلا اسم أو معرّف جهاز أو موقع.</string>
+    <string name="setting_city">المدينة</string>
+    <string name="city_prefer_not">أفضّل عدم الذكر</string>
+    <string name="section_alarm">المنبّه</string>
+    <string name="sound_voice">رسائل صوتية</string>
+    <string name="sound_voice_help">مقاطع صوتية مضحكة مدمجة تُختار عشوائيًا</string>
+    <string name="sound_video_ring">رنة الفيديو</string>
+    <string name="sound_video_ring_help">الرنة المستخدمة في فيديوهات التطبيق</string>
+    <string name="sound_ringtone">نغمة الهاتف</string>
+    <string name="sound_ringtone_help">اختر أحد أصوات هاتفك</string>
+    <string name="sound_custom">ملف صوت أو موسيقى</string>
+    <string name="sound_custom_help">اختر أي ملف صوتي</string>
+    <string name="setting_voice_language">لغة الرسائل الصوتية</string>
+    <string name="setting_snooze">الغفوة</string>
+    <string name="setting_max_ring">أقصى مدة للرنين</string>
+    <string name="setting_vibrate">اهتزاز</string>
+    <string name="preview_sound">تجربة المنبّه</string>
+    <string name="preview_stop">إيقاف التجربة</string>
+    <string name="section_about">إعداد الهاتف</string>
+    <string name="setting_setup_guide">دليل الإعداد</string>
+    <string name="setting_setup_guide_help">الأذونات والبطارية وإعدادات الخلفية</string>
+    <string name="setting_background">النشاط في الخلفية</string>
+    <string name="setting_notifications">إعدادات الإشعارات</string>
+
+    <!-- Units -->
+    <plurals name="seconds">
+        <item quantity="zero">%d ثانية</item>
+        <item quantity="one">ثانية واحدة</item>
+        <item quantity="two">ثانيتان</item>
+        <item quantity="few">%d ثوانٍ</item>
+        <item quantity="many">%d ثانية</item>
+        <item quantity="other">%d ثانية</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="zero">%d دقيقة</item>
+        <item quantity="one">دقيقة واحدة</item>
+        <item quantity="two">دقيقتان</item>
+        <item quantity="few">%d دقائق</item>
+        <item quantity="many">%d دقيقة</item>
+        <item quantity="other">%d دقيقة</item>
+    </plurals>
+    <plurals name="outages">
+        <item quantity="zero">%d انقطاع</item>
+        <item quantity="one">انقطاع واحد</item>
+        <item quantity="two">انقطاعان</item>
+        <item quantity="few">%d انقطاعات</item>
+        <item quantity="many">%d انقطاعًا</item>
+        <item quantity="other">%d انقطاع</item>
+    </plurals>
+    <string name="short_minutes">%dد</string>
+    <string name="short_seconds">%dث</string>
+    <string name="duration_hm">%1$dس %2$dد</string>
+    <string name="duration_m">%1$dد</string>
+    <string name="duration_s">%1$dث</string>
+
+    <!-- Outage log -->
+    <string name="log_title">سجل الانقطاعات</string>
+    <string name="log_clear">مسح</string>
+    <string name="log_clear_title">مسح سجل الانقطاعات؟</string>
+    <string name="log_clear_text">سيحذف هذا كل انقطاع مسجّل على هذا الهاتف. الوزارة ستوافق بالتأكيد.</string>
+    <string name="log_empty">لا توجد انقطاعات مسجّلة بعد. استمتع ما دام الأمر مستمرًا.</string>
+    <string name="log_ongoing">يوجد انقطاع الآن</string>
+    <string name="log_ongoing_since">منذ %1$s، %2$s حتى الآن</string>
+    <string name="log_monthly">المجاميع الشهرية</string>
+    <string name="log_month_summary">%1$s في العتمة · %2$s</string>
+    <string name="log_month_average">متوسط الانقطاع: %1$s</string>
+    <string name="log_satire">البرنامج الرسمي: ٤ ساعات قطع وساعتان وصل. التوقعات الرسمية: الشهر القادم أفضل.</string>
+    <string name="log_all">كل الانقطاعات</string>
+
+    <!-- Setup guide -->
+    <string name="setup_title">الإعداد</string>
+    <string name="setup_intro">خطوات تُنفَّذ مرة واحدة حتى لا يوقف أندرويد التطبيق أثناء نومك.</string>
+    <string name="setup_allow">السماح</string>
+    <string name="setup_open_settings">فتح الإعدادات</string>
+    <string name="setup_done_mark">✓ تم</string>
+    <string name="setup_notif_title">الإشعارات</string>
+    <string name="setup_notif_body">ضرورية لإشعار الحالة وللمنبّه نفسه.</string>
+    <string name="setup_battery_title">تحسين البطارية</string>
+    <string name="setup_battery_body">اسمح للتطبيق بالعمل دون قيود حتى لا يجمّده أندرويد في الليل.</string>
+    <string name="setup_fullscreen_title">منبّه بملء الشاشة</string>
+    <string name="setup_fullscreen_body">يتيح للمنبّه إضاءة الشاشة والظهور فوق شاشة القفل.</string>
+    <string name="setup_bg_title">النشاط في الخلفية</string>
+    <string name="setup_bg_xiaomi">في Xiaomi وRedmi وPOCO: فعّل التشغيل التلقائي لتطبيق «إجت الكهربا!»، واضبط موفر البطارية على «بلا قيود».</string>
+    <string name="setup_bg_samsung">في Samsung: الإعدادات › البطارية › حدود الاستخدام في الخلفية › أضف «إجت الكهربا!» إلى «التطبيقات التي لا تنام أبدًا».</string>
+    <string name="setup_bg_huawei">في Huawei وHonor: تشغيل التطبيقات › «إجت الكهربا!» › الإدارة يدويًا، واسمح بالخيارات الثلاثة.</string>
+    <string name="setup_bg_oppo">في OPPO وrealme وOnePlus: اسمح بالتشغيل التلقائي واضبط استخدام البطارية على «السماح بالنشاط في الخلفية».</string>
+    <string name="setup_bg_vivo">في vivo: اسمح لتطبيق «إجت الكهربا!» بالبدء في الخلفية وباستهلاك عالٍ للطاقة في الخلفية.</string>
+    <string name="setup_bg_generic">تأكد من السماح بالنشاط في الخلفية لتطبيق «إجت الكهربا!» من إعدادات البطارية.</string>
+    <string name="setup_data_title">ساعدنا في إحصاء العتمة</string>
+    <string name="setup_data_body">شارك سجلات الانقطاع دون هوية من أجل إحصاءات عامة: وقت البداية والمدة والمدينة فقط. بلا اسم أو معرّف جهاز أو إذن موقع. يمكنك تغيير هذا لاحقًا.</string>
+    <string name="setup_done">تم</string>
+
+    <!-- Cities -->
+    <string name="city_damascus">دمشق</string>
+    <string name="city_rif_dimashq">ريف دمشق</string>
+    <string name="city_aleppo">حلب</string>
+    <string name="city_homs">حمص</string>
+    <string name="city_hama">حماة</string>
+    <string name="city_latakia">اللاذقية</string>
+    <string name="city_tartus">طرطوس</string>
+    <string name="city_idlib">إدلب</string>
+    <string name="city_daraa">درعا</string>
+    <string name="city_suwayda">السويداء</string>
+    <string name="city_quneitra">القنيطرة</string>
+    <string name="city_deir_ez_zor">دير الزور</string>
+    <string name="city_raqqa">الرقة</string>
+    <string name="city_hasakah">الحسكة</string>
+    <string name="city_qamishli">القامشلي</string>
+</resources>
