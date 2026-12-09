@@ -157,7 +157,7 @@ async function getStats(env, url) {
 /* ---------- the showcase website (GitHub Pages) ---------- */
 
 // Where GitHub Pages publishes docs/. Can be overridden with PAGES_ORIGIN in wrangler.toml.
-const DEFAULT_PAGES_ORIGIN = "https://j3farsale7.github.io/Power_s-Back";
+const DEFAULT_PAGES_ORIGIN = "https://jaafarsaleh.dev/Power_s-Back";
 
 async function servePage(request, env, url) {
   const origin = (env.PAGES_ORIGIN || DEFAULT_PAGES_ORIGIN).replace(/\/+$/, "");

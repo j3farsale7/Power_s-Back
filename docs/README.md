@@ -80,6 +80,6 @@ The Worker answers these paths itself, so never create files or folders here wit
 
 ## How it's hosted
 
-- GitHub Pages: repository **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/docs`**. It then lives at `https://j3farsale7.github.io/Power_s-Back/`.
+- GitHub Pages: repository **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/docs`**. Because the GitHub account uses the custom domain jaafarsaleh.dev, it lives at `https://jaafarsaleh.dev/Power_s-Back/`.
 - The Worker (`server/src/index.js`) keeps `/config.json` and `/v1/*` for the app, and passes every other path through to that GitHub Pages address. The address is `PAGES_ORIGIN` in `server/wrangler.toml`.
 - So website edits never need a Worker deploy. Only changes inside `server/` do.
