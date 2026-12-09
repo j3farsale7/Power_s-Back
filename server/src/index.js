@@ -4,6 +4,9 @@
  *   GET  /config.json   Remote config for the app (stored in Workers KV, editable in the dashboard)
  *   POST /v1/outages    Anonymous outage records from the app (stored in D1)
  *   GET  /v1/stats      Public totals per city, e.g. /v1/stats?days=30
+ *   GET  anything else  The showcase website. It lives in the repo's docs/ folder, is published
+ *                       by GitHub Pages, and this Worker passes it through (see servePage).
+ *                       So the website is edited on GitHub, and the app's paths above stay here.
  *
  * Important: the app deletes a batch from its queue only when it gets a 2xx answer.
  * So bad records are skipped one by one and we still answer 200. Otherwise one broken
@@ -32,8 +35,11 @@ export default {
       if (pathname === "/config.json" && request.method === "GET") return await getConfig(env, url);
       if (pathname === "/v1/outages" && request.method === "POST") return await postOutages(request, env);
       if (pathname === "/v1/stats" && request.method === "GET") return await getStats(env, url);
-      if (pathname === "/") return text("PowersBack server is running.\n");
-      return text("Not found\n", 404);
+      if (pathname === "/health") return text("PowersBack server is running.\n");
+      // The API paths never fall through to the website.
+      if (pathname === "/config.json" || pathname.startsWith("/v1/")) return text("Not found\n", 404);
+      if (request.method === "GET" || request.method === "HEAD") return await servePage(request, env, url);
+      return text("Method not allowed\n", 405);
     } catch (err) {
       console.error("Unhandled error:", err);
       return text("Server error\n", 500);
@@ -146,6 +152,54 @@ async function getStats(env, url) {
     .all();
 
   return json({ days, since, cities: results }, 200, "public, max-age=300");
+}
+
+/* ---------- the showcase website (GitHub Pages) ---------- */
+
+// Where GitHub Pages publishes docs/. Can be overridden with PAGES_ORIGIN in wrangler.toml.
+const DEFAULT_PAGES_ORIGIN = "https://j3farsale7.github.io/Power_s-Back";
+
+async function servePage(request, env, url) {
+  const origin = (env.PAGES_ORIGIN || DEFAULT_PAGES_ORIGIN).replace(/\/+$/, "");
+  const upstream = new URL(origin + url.pathname + url.search);
+
+  let res;
+  try {
+    res = await fetch(upstream.toString(), {
+      method: request.method,
+      headers: { "accept": request.headers.get("accept") || "*/*" },
+      redirect: "manual",
+      cf: { cacheEverything: true, cacheTtl: 300 },
+    });
+  } catch (err) {
+    console.error("GitHub Pages fetch failed:", err);
+    return text("PowersBack server is running. The website is unavailable right now.\n", 502);
+  }
+
+  // GitHub may redirect, e.g. "/images" -> "/images/", or to the account's custom domain.
+  // Follow it on the server side, so visitors stay on this domain.
+  if (res.status >= 300 && res.status < 400 && res.headers.get("location")) {
+    const target = new URL(res.headers.get("location"), upstream);
+    const targetBase = new URL(origin + "/");
+    if (target.pathname.startsWith(targetBase.pathname) && target.host === targetBase.host) {
+      // Redirect inside the site: tell the browser the matching path on our own domain.
+      const local = "/" + target.pathname.slice(targetBase.pathname.length) + target.search;
+      return new Response(null, { status: res.status, headers: { location: local } });
+    }
+    // Redirect to another host (for example a custom domain on the GitHub account): fetch it for the visitor.
+    res = await fetch(target.toString(), {
+      method: request.method,
+      headers: { "accept": request.headers.get("accept") || "*/*" },
+      cf: { cacheEverything: true, cacheTtl: 300 },
+    });
+  }
+
+  const headers = new Headers(res.headers);
+  for (const h of ["set-cookie", "x-github-request-id", "x-fastly-request-id", "x-served-by",
+                   "x-cache", "x-cache-hits", "x-timer", "via", "access-control-allow-origin"]) {
+    headers.delete(h);
+  }
+  return new Response(res.body, { status: res.status, headers });
 }
 
 /* ---------- helpers ---------- */

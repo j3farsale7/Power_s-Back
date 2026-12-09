@@ -21,3 +21,8 @@ id = "15fde0f5858149e69057a90078bd0be5"
 
 [observability]
 enabled = true
+
+# The showcase website at "/" is the repo's docs/ folder, published by GitHub Pages.
+# The Worker passes it through, so you edit the website on GitHub and never redeploy for it.
+[vars]
+PAGES_ORIGIN = "https://j3farsale7.github.io/Power_s-Back"

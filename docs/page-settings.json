@@ -1,0 +1,40 @@
+{
+  "_help": "Switches for the Power's Back page. See docs/README.md. Wording lives in lang/en.json and lang/ar.json.",
+
+  "default_language": "auto",
+
+  "download": {
+    "apk_url": "https://github.com/j3farsale7/Power_s-Back/releases/latest/download/app-release.apk",
+    "version": ""
+  },
+
+  "google_play": {
+    "url": ""
+  },
+
+  "links": {
+    "github": "https://github.com/j3farsale7/Power_s-Back",
+    "portfolio": "https://jaafarsaleh.dev/"
+  },
+
+  "hero": {
+    "image_off": "images/screenshots/ar-1-off.jpg",
+    "image_on": "images/screenshots/ar-2-waiting.jpg"
+  },
+
+  "screenshots": [
+    { "file": "images/screenshots/ar-1-off.jpg", "file_en": "", "caption": "off" },
+    { "file": "images/screenshots/ar-2-waiting.jpg", "file_en": "", "caption": "waiting" },
+    { "file": "images/screenshots/ar-3-log.jpg", "file_en": "", "caption": "log" },
+    { "file": "images/screenshots/ar-4-settings.jpg", "file_en": "", "caption": "settings" },
+    { "file": "images/screenshots/ar-5-sounds.jpg", "file_en": "", "caption": "sounds" },
+    { "file": "images/screenshots/ar-6-sharing.jpg", "file_en": "", "caption": "sharing" }
+  ],
+
+  "videos": {
+    "show": true,
+    "items": [
+      { "youtube": "", "title_en": "How Power's Back works", "title_ar": "كيف يعمل «إجت الكهربا!»" }
+    ]
+  }
+}

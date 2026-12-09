@@ -71,6 +71,7 @@ The full flow is in [`Electricity Alarm App Spec.md`](Electricity%20Alarm%20App%
 │       ├── assets/voices/            built-in voice clips (see voices/README.txt)
 │       └── res/                      strings (English + Arabic), Cairo font, icons
 ├── server/                           Cloudflare Worker + D1 for remote config and anonymous stats
+├── docs/                             the showcase website (GitHub Pages), see docs/README.md
 ├── design-changes/                   logo, Play Store icon, ringing-screen design and ringtone
 ├── Electricity Alarm App Spec.md     the original product spec
 └── TODO.md

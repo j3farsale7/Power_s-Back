@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Power's Back! · The alarm that wakes you when the power returns",
+    "description": "A free Android alarm that rings when the grid power comes back after an outage. Made in Syria, in the dark."
+  },
+
+  "nav": {
+    "why": "Why",
+    "how": "How it works",
+    "features": "Features",
+    "screenshots": "Screenshots",
+    "videos": "Videos",
+    "download": "Download",
+    "switch_language": "عربي"
+  },
+
+  "hero": {
+    "eyebrow": "Free Android app",
+    "title": "Power's Back!",
+    "title_alt": "إجت الكهربا!",
+    "tagline": "Plug your phone into the wall, press the big red button and go to sleep. When the electricity comes back, your phone rings.",
+    "download": "Download APK",
+    "download_sub": "Direct from GitHub",
+    "play": "Google Play",
+    "play_sub_active": "Get it on",
+    "play_sub_inactive": "Coming soon to",
+    "coming_soon": "Coming soon to Google Play!",
+    "requirements": "Android 6.0 or newer · Arabic and English · No ads",
+    "switch_hint": "Try the switch"
+  },
+
+  "why": {
+    "label": "Why I made it",
+    "title": "Living around power cuts shouldn't cost you your sleep",
+    "body": [
+      "In Syria the power runs in cycles, often around four hours off and two hours on, and the \"on\" hours love to arrive in the middle of the night. Sleep through them and the phone stays empty, the washing stays dirty and the water stays cold.",
+      "I built Power's Back to help people get over the everyday hurdles that come with electricity cuts, the same hurdles I've been facing myself recently. It's a small tool, and a small piece of satire about \"better next month\" schedules."
+    ],
+    "signature": "Jaafar Saleh"
+  },
+
+  "how": {
+    "label": "How it works",
+    "title": "Your charger becomes a power sensor",
+    "steps": [
+      { "title": "Press the red button", "text": "Leave the phone plugged into a regular wall socket and switch the app on." },
+      { "title": "It waits for the outage", "text": "If the phone is charging, the app waits quietly for the power to cut." },
+      { "title": "Armed", "text": "Once the power is off, the app arms itself and starts timing the outage." },
+      { "title": "Power detected", "text": "Charging starts again. The app waits a short confirmation delay so a flicker can't fool it." },
+      { "title": "Ring!", "text": "The alarm rings, even in silent mode. Already awake and using the phone? You get 30 seconds to skip it." }
+    ],
+    "tip": "Tip: use a socket on the grid, not one powered by a battery, UPS or solar inverter. Otherwise the phone never notices the outage."
+  },
+
+  "features": {
+    "label": "Features",
+    "title": "Small app, lots of thought",
+    "items": [
+      { "icon": "bolt", "title": "One big retro button", "text": "No menus to dig through at 3 AM. Status lights show the delay, cycles left and home sharing." },
+      { "icon": "shield", "title": "Flicker protection", "text": "An adjustable confirmation delay, two minutes by default, so a short blip doesn't wake you." },
+      { "icon": "bell", "title": "Rings through silent mode", "text": "Uses the alarm channel and a full-screen alarm with Stop and Snooze, plus a maximum ring time." },
+      { "icon": "voice", "title": "Funny voice alarms", "text": "Built-in Arabic voice clips picked at random, or any ringtone or sound file you choose." },
+      { "icon": "wifi", "title": "Home sharing", "text": "One phone on a grid socket tells every phone on the same Wi-Fi, so the whole house wakes up." },
+      { "icon": "log", "title": "Outage log", "text": "The start and length of every outage, with monthly totals and averages." },
+      { "icon": "cycle", "title": "Cycles", "text": "Ring once, a few times, or every time the power comes back all night." },
+      { "icon": "tile", "title": "Quick Settings tile", "text": "Turn the alarm on and off from the notification shade." },
+      { "icon": "globe", "title": "Arabic and English", "text": "Switch languages inside the app. Optional anonymous outage stats per city." }
+    ]
+  },
+
+  "screenshots": {
+    "label": "Screenshots",
+    "title": "A control panel for the night shift",
+    "hint": "Tap a screenshot to see it bigger.",
+    "captions": {
+      "off": "Off, ready to be pressed",
+      "waiting": "On, waiting for the outage",
+      "log": "Outage log with monthly totals",
+      "settings": "Every value is adjustable",
+      "sounds": "Voice clips, ringtones or your own file",
+      "sharing": "Home sharing and anonymous stats"
+    }
+  },
+
+  "videos": {
+    "label": "Videos",
+    "title": "See it in action",
+    "coming_soon": "Video coming soon",
+    "play": "Play video"
+  },
+
+  "cta": {
+    "title": "Never sleep through the power again",
+    "text": "Free, no ads, no account. Download the APK and install it on your phone."
+  },
+
+  "footer": {
+    "made_by": "Made by Jaafar Saleh",
+    "made_in": "Made in Syria, in the dark.",
+    "github": "Source on GitHub",
+    "portfolio": "More projects",
+    "license": "Licensed under CC BY-NC-SA 4.0"
+  },
+
+  "lightbox": {
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next"
+  }
+}
