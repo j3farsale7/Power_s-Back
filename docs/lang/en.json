@@ -74,7 +74,7 @@
     "hint": "Tap a screenshot to see it bigger.",
     "captions": {
       "off": "Off, ready to be pressed",
-      "waiting": "On, waiting for the outage",
+      "waiting": "Armed, rings when the power comes back",
       "log": "Outage log with monthly totals",
       "settings": "Every value is adjustable",
       "sounds": "Voice clips, ringtones or your own file",
