@@ -34,15 +34,15 @@
   "videos": {
     "show": true,
     "items": [
-      { "youtube": "https://youtube.com/shorts/exnMh-Hisi8?feature=share", "title_en": "How it started", "title_ar": "كيف بلشت القصة" }
-      { "youtube": "https://youtube.com/shorts/lO9DOZSLQV0?feature=share", "title_en": "Umm Ahmad's laundry", "title_ar": "غسيلات أم أحمد" }
-      { "youtube": "https://youtube.com/shorts/CTiEbFr8NVM?feature=share", "title_en": "Sami and the water heater", "title_ar": "سامي والمي السخنة" }
-      { "youtube": "https://youtube.com/shorts/a_5S5_1TeRA?feature=share", "title_en": "Umm Rami and the school smock", "title_ar": "أم رامي ومريول المدرسة" }
-      { "youtube": "https://youtube.com/shorts/NCY_952Zr_k?feature=share", "title_en": "The guests are coming tomorrow", "title_ar": "الضيوف جايين بكرا" }
-      { "youtube": "https://youtube.com/shorts/d6mYp-SO5_Y?feature=share", "title_en": "Home Wi-Fi signal alert feature", "title_ar": "ميزة التنبيه على مستوى الواي فاي المنزلي" }
-      { "youtube": "https://youtube.com/shorts/3bIz2s9iRuY?feature=share", "title_en": "Electrical Flickers – The Delay and Verification Feature", "title_ar": "رمشات الكهربا - ميزة التأخير والتأكد" }
-      { "youtube": "https://youtube.com/shorts/goy6AJrmCBQ?feature=share", "title_en": "Graduation project in two days", "title_ar": "مشروع التخرّج بعد يومين" }
-      { "youtube": "https://youtube.com/shorts/f1s3pzj2KjE?feature=share", "title_en": "One single red button", "title_ar": "زر واحد أحمر" }
+      { "youtube": "https://youtube.com/shorts/exnMh-Hisi8?feature=share", "title_en": "How it started", "title_ar": "كيف بلشت القصة" },
+      { "youtube": "https://youtube.com/shorts/lO9DOZSLQV0?feature=share", "title_en": "Umm Ahmad's laundry", "title_ar": "غسيلات أم أحمد" },
+      { "youtube": "https://youtube.com/shorts/CTiEbFr8NVM?feature=share", "title_en": "Sami and the water heater", "title_ar": "سامي والمي السخنة" },
+      { "youtube": "https://youtube.com/shorts/a_5S5_1TeRA?feature=share", "title_en": "Umm Rami and the school smock", "title_ar": "أم رامي ومريول المدرسة" },
+      { "youtube": "https://youtube.com/shorts/NCY_952Zr_k?feature=share", "title_en": "The guests are coming tomorrow", "title_ar": "الضيوف جايين بكرا" },
+      { "youtube": "https://youtube.com/shorts/d6mYp-SO5_Y?feature=share", "title_en": "Home Wi-Fi signal alert feature", "title_ar": "ميزة التنبيه على مستوى الواي فاي المنزلي" },
+      { "youtube": "https://youtube.com/shorts/3bIz2s9iRuY?feature=share", "title_en": "Electrical Flickers – The Delay and Verification Feature", "title_ar": "رمشات الكهربا - ميزة التأخير والتأكد" },
+      { "youtube": "https://youtube.com/shorts/goy6AJrmCBQ?feature=share", "title_en": "Graduation project in two days", "title_ar": "مشروع التخرّج بعد يومين" },
+      { "youtube": "https://youtube.com/shorts/f1s3pzj2KjE?feature=share", "title_en": "One single red button", "title_ar": "زر واحد أحمر" },
       { "youtube": "https://youtube.com/shorts/n63iPjgUyuU?feature=share", "title_en": "Fake electricity", "title_ar": "الكهربا الكذّابة" }
     ]
   }
