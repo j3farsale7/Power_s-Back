@@ -231,7 +231,12 @@
       } else {
         // Light "click to play" thumbnail: the YouTube player loads only when needed, so the page stays fast.
         var thumb = el("img");
-        thumb.src = "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg";
+        // Shorts have a tall thumbnail (oardefault). If YouTube has none, fall back to the normal one.
+        thumb.src = "https://i.ytimg.com/vi/" + id + "/oardefault.jpg";
+        thumb.onerror = function () {
+          thumb.onerror = null;
+          thumb.src = "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg";
+        };
         thumb.alt = "";
         thumb.loading = "lazy";
         var btn = el("button", "video-play");
