@@ -233,10 +233,14 @@
         var thumb = el("img");
         // Shorts have a tall thumbnail (oardefault). If YouTube has none, fall back to the normal one.
         thumb.src = "https://i.ytimg.com/vi/" + id + "/oardefault.jpg";
-        thumb.onerror = function () {
-          thumb.onerror = null;
+        // When a tall thumbnail doesn't exist, YouTube sends a small gray placeholder (120 px wide)
+        // instead of an error, so check the size too and switch to the normal thumbnail.
+        var useNormalThumb = function () {
+          thumb.onerror = thumb.onload = null;
           thumb.src = "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg";
         };
+        thumb.onerror = useNormalThumb;
+        thumb.onload = function () { if (thumb.naturalWidth <= 120) useNormalThumb(); };
         thumb.alt = "";
         thumb.loading = "lazy";
         var btn = el("button", "video-play");
